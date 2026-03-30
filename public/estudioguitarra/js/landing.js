@@ -46,7 +46,7 @@
             sp.style.alignSelf = 'flex-start';
             sp.style.cursor = 'default';
             sp.setAttribute('role', 'status');
-            sp.textContent = 'Contenido en preparación';
+            sp.textContent = 'En espera de aprobación';
             action.appendChild(sp);
           }
         }
