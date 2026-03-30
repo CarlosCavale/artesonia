@@ -753,7 +753,8 @@
   /* NOTE_NAMES ya declarado arriba (mástil interactivo) */
 
   function buildDiatonicChords(root, scaleType) {
-    const rootMidi = SESS_MIDI[root] || 60;
+    /** Una octava por debajo del registro típico de práctica (teclado de sesión). */
+    const rootMidi = (SESS_MIDI[root] || 60) - 12;
     const scale    = scaleType === 'major' ? MAJOR_SCALE : MINOR_SCALE;
     const quality  = scaleType === 'major' ? MAJOR_QUALITY : MINOR_QUALITY;
     return scale.map((interval, i) => {
@@ -834,7 +835,6 @@
         audio.timeSig = state.sess.timeSig;
         audio.setBpm(state.bpm);
         fpSetMuteState('guitar', true);
-        window.fpSelectInst('keyboard', 'strings');
         state.sess.playing = true;
         audio.start('session');
         updatePulse(true);
@@ -888,6 +888,7 @@
     renderOyeChords();
     buildFretboard('none');
     window.fpSessUpdateChords(); // poblar dropdowns de acordes con C mayor
+    window.fpSelectInst('keyboard', 'piano'); // mixer: teclado inicial = piano
   }
 
   if (document.readyState === 'loading') {

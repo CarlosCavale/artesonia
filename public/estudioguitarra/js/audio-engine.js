@@ -34,7 +34,7 @@
 
       // Variantes de instrumentos
       this.drumVariant     = 'acoustic';  // acoustic | electronic | latin
-      this.keyboardVariant = 'organ';     // organ | piano | strings
+      this.keyboardVariant = 'piano';       // organ | piano | strings
       this.guitarVariant   = 'clean';     // clean | rock | jazz
 
       // Mutes (true = silenciado)
