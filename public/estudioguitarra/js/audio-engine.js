@@ -762,7 +762,8 @@
       const t0 = this.ctx.currentTime + 0.02;
       const beatDur = 60 / this.bpm;
       const major = [60,62,64,65,67,69,71,72];
-      const penta = [60,63,65,67,70];
+      /* La menor pentatónica: A C D E G (no Do menor: eso sería 60,63,65,67,70). */
+      const penta = [57, 60, 62, 64, 67];
       const seq = type === 'pentatonic' ? [...penta, ...penta.slice().reverse()] : [...major, ...major.slice().reverse()];
       seq.forEach((midi, i) => this._playGuitar(t0 + i * beatDur * 0.5, beatDur * 0.45, midi, 0.5));
     }
