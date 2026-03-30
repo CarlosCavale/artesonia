@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clase 1 — Fundamentos | EstudioGuitarra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/estudioguitarra.css">
+</head>
+<body>
+  <!-- ── CABECERA CON PASOS ── -->
+  <header class="cls-header">
+    <div class="cls-header-top">
+      <a class="eg-logo" href="/estudioguitarra/">Estudio<span>Guitarra</span></a>
+      <span class="cls-class-label">Clase 1 · Guitarra eléctrica</span>
+      <div class="cls-header-actions">
+        <a href="/estudioguitarra/" class="eg-btn ghost cls-back-btn">← Clases</a>
+        <button class="eg-btn ghost cls-step-btn-nav" id="header-prev" onclick="fpPrev()" disabled title="Paso anterior">‹ Ant.</button>
+        <button class="eg-btn ghost cls-step-btn-nav" id="header-next" onclick="fpNext()" title="Paso siguiente">Sig. ›</button>
+      </div>
+    </div>
+    <!-- Barra de pasos (responsive: hamburger en móvil) -->
+    <div class="cls-steps-wrapper">
+      <button class="steps-hamburger" id="steps-hamburger" onclick="toggleStepsMenu()">☰ Lecciones</button>
+      <nav class="cls-steps" id="cls-steps-nav" aria-label="Pasos de la clase">
+        <button class="step-btn active" onclick="goToStep(0)" data-idx="0"><span class="step-num">1</span> Postura</button>
+        <button class="step-btn" onclick="goToStep(1)" data-idx="1"><span class="step-num">2</span> 1.ª posición</button>
+        <button class="step-btn" onclick="goToStep(2)" data-idx="2"><span class="step-num">3</span> Escalas</button>
+        <button class="step-btn" onclick="goToStep(3)" data-idx="3"><span class="step-num">4</span> Acordes</button>
+        <button class="step-btn" onclick="goToStep(4)" data-idx="4"><span class="step-num">5</span> Tablatura</button>
+        <button class="step-btn" onclick="goToStep(5)" data-idx="5"><span class="step-num">6</span> Repertorio</button>
+        <button class="step-btn" onclick="goToStep(6)" data-idx="6"><span class="step-num">7</span> Tareas</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── CONTENIDO PRINCIPAL ── -->
+  <main class="cls-main">
+
+    <!-- ═══════════════════════════════════════
+         PASO 1 — POSTURA
+    ═══════════════════════════════════════════ -->
+    <section class="eg-step-section active" id="step-0">
+      <div class="step-hero">
+        <span class="step-badge">Paso 1 de 7</span>
+        <h2>Postura y salud</h2>
+        <p class="lead">Antes de tocar una sola nota, aprendemos cómo sostener el instrumento correctamente. Una postura sana previene lesiones, reduce la fatiga y permite tocar durante más tiempo con menos esfuerzo. Esto es especialmente importante: el cuerpo adulto necesita más tiempo para recuperarse de tensiones acumuladas.</p>
+      </div>
+
+      <div class="eg-tabs">
+        <button class="eg-tab-btn active" data-tab="aprendo" onclick="switchTab('step-0','aprendo')">Aprendo</button>
+        <button class="eg-tab-btn" data-tab="practico" onclick="switchTab('step-0','practico')">Practico</button>
+      </div>
+
+      <!-- APRENDO -->
+      <div class="eg-tab-panel" data-panel="aprendo">
+        <div class="eg-grid cols2">
+          <div class="eg-card">
+            <h3>Cuerpo y asiento</h3>
+            <p>Siéntate en el borde de una silla firme. Espalda recta pero relajada (no rígida), ambos pies planos en el suelo. Apoya la cintura de la guitarra sobre el muslo derecho. La mano derecha queda a la altura de las cuerdas sin forzar el hombro hacia abajo. Usa correa aunque estés sentado para distribuir el peso del instrumento.</p>
+            <ul class="eg-list">
+              <li>Hombros relajados, no levantados</li>
+              <li>Cuello recto, sin inclinarte sobre la guitarra</li>
+              <li>Evita cruzar las piernas: desestabiliza la guitarra</li>
+              <li>Pausas cada 20–25 min para estirar muñecas y hombros</li>
+            </ul>
+            <div class="img-box">
+              <img src="../../images/postura-cuerpo.jpg" alt="Postura corporal con guitarra eléctrica"
+                   onerror="this.src='https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=800&q=80&auto=format&fit=crop'">
+            </div>
+          </div>
+
+          <div class="eg-card">
+            <h3>Mano izquierda — el mástil</h3>
+            <p>El pulgar va <strong>detrás del mástil</strong>, aproximadamente frente al dedo medio. Los cuatro dedos se curvan para que las yemas (no las almohadillas) presionen las cuerdas. Presiona <strong>justo detrás del traste</strong>, no encima del metal ni a mitad del espacio. La muñeca debe quedar neutra, sin doblarse hacia adelante ni hacia atrás.</p>
+            <ul class="eg-list">
+              <li>Dedo 1 = índice, 2 = medio, 3 = anular, 4 = meñique</li>
+              <li>Un dedo por traste como principio general</li>
+              <li>Presión mínima suficiente: el sonido limpio es la guía</li>
+              <li>Si duele la muñeca: revisa el ángulo del pulgar</li>
+            </ul>
+            <div class="img-box">
+              <img src="../../images/postura-mano-izquierda.jpg" alt="Mano izquierda en el mástil"
+                   onerror="this.src='https://images.unsplash.com/photo-1525201548942-d8732f6617a0?w=800&q=80&auto=format&fit=crop'">
+            </div>
+          </div>
+
+          <div class="eg-card">
+            <h3>Mano derecha — rasgueo y púa</h3>
+            <p>El antebrazo descansa sobre el cuerpo de la guitarra (el aro). El movimiento de rasgueo viene de la <strong>muñeca</strong>, no del codo. Al puntear, el movimiento es corto y controlado. La muñeca debe flotar levemente por encima de las cuerdas, sin apoyarse en el puente salvo en técnica específica.</p>
+            <ul class="eg-list">
+              <li>Relaja el hombro derecho constantemente</li>
+              <li>El codo no se mueve en el rasgueo básico</li>
+              <li>Micro-movimiento de muñeca = control y velocidad</li>
+            </ul>
+            <div class="img-box">
+              <img src="../../images/postura-mano-derecha.jpg" alt="Mano derecha rasgueando"
+                   onerror="this.src='https://images.unsplash.com/photo-1465821185615-75be80a2e747?w=800&q=80&auto=format&fit=crop'">
+            </div>
+          </div>
+
+          <div class="eg-card">
+            <h3>La uñeta (púa)</h3>
+            <p>Para principiantes, una púa de <strong>grosor medio (0.60–0.80 mm)</strong> es ideal: flexible para rasgueos, lo suficientemente firme para puntear. Sostenla entre el pulgar y el lateral del índice, con apenas la punta asomando (3–4 mm). El ángulo respecto a las cuerdas debe ser de unos 30°–45°, no perpendicular.</p>
+            <ul class="eg-list">
+              <li>No la agarres tan fuerte que te tense el antebrazo</li>
+              <li>No la agarres tan suelta que se mueva al tocar</li>
+              <li>Si se te escapa, usa una  (uñeta) con textura antideslizante</li>
+              <li>Experimenta distintos grosores en las semanas siguientes</li>
+            </ul>
+            <div class="img-box">
+              <img src="../../images/postura-uneta.jpg" alt="Cómo sostener la púa"
+                   onerror="this.src='https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&q=80&auto=format&fit=crop'">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRACTICO -->
+      <div class="eg-tab-panel hidden" data-panel="practico">
+        <p>Antes de cada sesión de práctica, repasa este checklist. Si algún ítem no está bien, corrígelo antes de tocar. Tu cuerpo te lo agradecerá con el tiempo.</p>
+        <ul class="posture-list" id="posture-list">
+          <li class="posture-item" data-id="p1" onclick="togglePosture(this)"><span class="posture-check"></span><span>Espalda recta y relajada, pies planos en el suelo</span></li>
+          <li class="posture-item" data-id="p2" onclick="togglePosture(this)"><span class="posture-check"></span><span>Hombros caídos, no levantados ni contraídos</span></li>
+          <li class="posture-item" data-id="p3" onclick="togglePosture(this)"><span class="posture-check"></span><span>Guitarra apoyada estable (no la sostengo solo con el brazo)</span></li>
+          <li class="posture-item" data-id="p4" onclick="togglePosture(this)"><span class="posture-check"></span><span>Pulgar izquierdo detrás del mástil (no asomado por arriba)</span></li>
+          <li class="posture-item" data-id="p5" onclick="togglePosture(this)"><span class="posture-check"></span><span>Muñeca izquierda sin doblar hacia adelante</span></li>
+          <li class="posture-item" data-id="p6" onclick="togglePosture(this)"><span class="posture-check"></span><span>Muñeca derecha relajada, antebrazo sobre el aro</span></li>
+          <li class="posture-item" data-id="p7" onclick="togglePosture(this)"><span class="posture-check"></span><span>Agarro la púa: firme pero sin tensión en el antebrazo</span></li>
+        </ul>
+        <div class="posture-progress"><div class="posture-progress-bar" id="posture-bar" style="width:0%"></div></div>
+        <div class="posture-ok" id="posture-ok">Excelente postura. ¡Ahora sí, a tocar!</div>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PASO 2 — PRIMERA POSICIÓN
+    ═══════════════════════════════════════════ -->
+    <section class="eg-step-section" id="step-1">
+      <div class="step-hero">
+        <span class="step-badge">Paso 2 de 7</span>
+        <h2>Primera posición en el mástil</h2>
+        <p class="lead">La primera posición es tu "oficina": el espacio donde tus dedos viven la mayor parte del tiempo al aprender. Comprenderla a fondo te da movilidad, seguridad y una base sólida para escalas, acordes y melodías. Todo lo que estudiaremos hoy parte desde aquí.</p>
+      </div>
+
+      <div class="eg-tabs">
+        <button class="eg-tab-btn active" data-tab="aprendo" onclick="switchTab('step-1','aprendo')">Aprendo</button>
+        <button class="eg-tab-btn" data-tab="practico" onclick="switchTab('step-1','practico')">Practico</button>
+      </div>
+
+      <!-- APRENDO -->
+      <div class="eg-tab-panel" data-panel="aprendo">
+        <div class="eg-grid cols2">
+          <div class="eg-card">
+            <h3>¿Qué es la primera posición?</h3>
+            <p>Se llama "primera posición" cuando el dedo índice (1) cubre el traste 1, el medio (2) el traste 2, el anular (3) el traste 3 y el meñique (4) el traste 4. Cada dedo "habita" un traste sin moverse salvo que el ejercicio lo requiera. Esto maximiza la eficiencia del movimiento.</p>
+          </div>
+          <div class="eg-card">
+            <h3>Las 6 cuerdas: nombres y memoria</h3>
+            <p>De la más grave a la más aguda: <strong>E – A – D – G – B – e</strong>. Truco mnemotécnico: <em>"Eddie Ate Dynamite, Good Bye Eddie"</em>. Al afinar, la cuerda más gruesa (E grave) tiene el sonido más bajo; la más fina (e aguda) el más alto.</p>
+          </div>
+          <div class="eg-card">
+            <h3>Cuerdas al aire</h3>
+            <p>Las cuerdas al aire (sin pisar) producen notas naturales: E2, A2, D3, G3, B3, E4. Cada traste que pises sube la nota medio tono (un semitono). Dos trastes = un tono completo. Estas relaciones son la base de toda la música.</p>
+          </div>
+          <div class="eg-card">
+            <h3>Principio: un dedo, un traste</h3>
+            <p>En primera posición, cada dedo es responsable de un traste. Esto evita movimientos innecesarios y desarrolla independencia digital, la capacidad de mover cada dedo por separado. Es incómodo al principio, pero con consistencia se vuelve natural en pocas semanas.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRACTICO -->
+      <div class="eg-tab-panel hidden" data-panel="practico">
+        <p>Explora el mástil haciendo clic en cualquier posición para escuchar la nota. Usa el selector de escala para ver qué notas pertenecen a cada patrón.</p>
+        <div class="scale-selector">
+          <button class="scale-btn active" data-scale="none" onclick="selectScale(this,'none')">Todas las notas</button>
+          <button class="scale-btn" data-scale="cmajor" onclick="selectScale(this,'cmajor')">Do mayor</button>
+          <button class="scale-btn" data-scale="aminor_penta" onclick="selectScale(this,'aminor_penta')">La menor pentatónica</button>
+        </div>
+        <div class="fretboard-wrap">
+          <div class="fretboard-grid" id="fretboard"></div>
+        </div>
+        <p class="hint">Verde = nota dentro de la escala seleccionada · Dorado = nota raíz · Haz clic para escuchar</p>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PASO 3 — ESCALAS
+    ═══════════════════════════════════════════ -->
+    <section class="eg-step-section" id="step-2">
+      <div class="step-hero">
+        <span class="step-badge">Paso 3 de 7</span>
+        <h2>Escalas en primera posición</h2>
+        <p class="lead">Una escala es una serie ordenada de notas que define el color de la música. La escala mayor da la base de prácticamente toda la música occidental. La escala pentatónica es su versión simplificada: cinco notas cuidadosamente elegidas para sonar siempre musicales.</p>
+      </div>
+
+      <div class="eg-tabs">
+        <button class="eg-tab-btn active" data-tab="aprendo" onclick="switchTab('step-2','aprendo')">Aprendo</button>
+        <button class="eg-tab-btn" data-tab="practico" onclick="switchTab('step-2','practico')">Practico</button>
+      </div>
+
+      <!-- APRENDO -->
+      <div class="eg-tab-panel" data-panel="aprendo">
+        <div class="eg-grid cols2">
+          <div class="eg-card">
+            <h3>Escala diatónica (Do mayor)</h3>
+            <p>Las 7 notas: <strong>Do – Re – Mi – Fa – Sol – La – Si</strong>. La estructura de intervalos es siempre la misma: T–T–S–T–T–T–S (T=tono, S=semitono). Esta escala es la columna vertebral de la música occidental. Todo lo que escuchas en radio, desde pop hasta rock clásico, está construido sobre ella o sus modos.</p>
+            <ul class="eg-list">
+              <li>7 notas, 8 con la octava</li>
+              <li>Sonido: "alegre", "brillante", resuelto</li>
+              <li>Base para acordes, progresiones y melodías</li>
+            </ul>
+          </div>
+          <div class="eg-card">
+            <h3>Escala pentatónica (La menor)</h3>
+            <p>Solo 5 notas: <strong>La – Do – Re – Mi – Sol</strong>. Son las mismas notas que Do mayor, pero empezando desde La (el "relativo menor"). Al eliminar el Fa y el Si se evitan los intervalos más tensos (4.ª aumentada y 7.ª mayor). Por eso esta escala suena bien <em>siempre</em>. Los mejores solos de rock clásico — Clapton, Page, Hendrix — se construyeron con esta escala.</p>
+            <ul class="eg-list">
+              <li>5 notas: ideal para empezar a improvisar</li>
+              <li>Sonido: "bluesy", expresivo, melancólico</li>
+              <li>Mismas notas que Do mayor, perspectiva distinta</li>
+            </ul>
+          </div>
+        </div>
+        <hr class="section-rule">
+        <h3 style="margin:0 0 .5rem">Patrón en primera posición</h3>
+        <p>A continuación el patrón de Do mayor y La menor pentatónica en los primeros cuatro trastes. En cada diagrama, <strong>la distancia horizontal entre números es proporcional al número de trastes</strong> (misma escala en todas las cuerdas, trastes 0 a 3).</p>
+        <div class="eg-grid cols2" style="margin-top:.75rem">
+          <div class="eg-card">
+            <h3>Do mayor — mapa en 1.ª posición</h3>
+            <p class="hint" style="margin:0 0 .35rem;font-size:.82rem">Regilla común: 2 guiones ≈ 1 semitono. Los números en la misma columna vertical = mismo traste.</p>
+            <div class="tab-block tab-pos-map">e |--0--1----3--|
+B |--0--1----3--|
+G |--0----2--3--|
+D |--0----2--3--|
+A |-------2--3--|
+E |--0--1----3--|</div>
+          </div>
+          <div class="eg-card">
+            <h3>La menor pentatónica</h3>
+            <p class="hint" style="margin:0 0 .35rem;font-size:.82rem">Misma regilla de trastes 0–3; dos notas por cuerda donde corresponde.</p>
+            <div class="tab-block tab-pos-map">e |--0------3---|
+B |----1----3---|
+G |--0----2-----|
+D |--0----2-----|
+A |--0------3---|
+E |--0------3---|</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRACTICO -->
+      <div class="eg-tab-panel hidden" data-panel="practico">
+        <p>Escucha los demos de cada escala y luego practica con el acompañamiento. Busca que tus notas coincidan con el pulso del metrónomo antes de subir el BPM.</p>
+        <div class="eg-grid cols2">
+          <div class="eg-card">
+            <h3>Demo — escala diatónica</h3>
+            <p>Escucha cómo suena la escala de Do mayor ascendente y descendente.</p>
+            <button class="eg-btn ghost" onclick="demoScale('major')" style="margin-top:.5rem">Escuchar Do mayor</button>
+          </div>
+          <div class="eg-card">
+            <h3>Demo — pentatónica</h3>
+            <p>La menor pentatónica: las 5 notas que usarás en el repertorio.</p>
+            <button class="eg-btn ghost" onclick="demoScale('pentatonic')" style="margin-top:.5rem">Escuchar La menor penta</button>
+          </div>
+        </div>
+        <p class="hint" style="margin-top:1rem">Usa el acompañamiento (player abajo) en modo "Escala" y practica el patrón subiendo y bajando. Empieza a 70 BPM.</p>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PASO 4 — ACORDES ABIERTOS
+    ═══════════════════════════════════════════ -->
+    <section class="eg-step-section" id="step-3">
+      <div class="step-hero">
+        <span class="step-badge">Paso 4 de 7</span>
+        <h2>Acordes abiertos</h2>
+        <p class="lead">Un acorde es la combinación de tres o más notas tocadas simultáneamente, creando una sensación armónica. Los acordes abiertos incluyen cuerdas al aire, lo que les da un sonido más resonante y son los más accesibles para empezar. Con solo cinco acordes puedes tocar cientos de canciones.</p>
+      </div>
+
+      <div class="eg-tabs">
+        <button class="eg-tab-btn active" data-tab="aprendo" onclick="switchTab('step-3','aprendo')">Aprendo</button>
+        <button class="eg-tab-btn" data-tab="practico" onclick="switchTab('step-3','practico')">Practico</button>
+      </div>
+
+      <!-- APRENDO -->
+      <div class="eg-tab-panel" data-panel="aprendo">
+        <p>Haz clic en cada acorde para escucharlo. El diagrama muestra: <strong>× = no tocar, ○ = cuerda al aire, punto dorado = traste a pisar</strong>. El número dentro del punto es el dedo.</p>
+        <div class="chord-row" id="chord-row"></div>
+        <hr class="section-rule">
+        <div class="eg-grid cols2">
+          <div class="eg-card">
+            <h3>Cómo leer el diagrama</h3>
+            <ul class="eg-list">
+              <li>Las 6 líneas verticales = 6 cuerdas (E grave izquierda, e aguda derecha)</li>
+              <li>Las líneas horizontales = trastes</li>
+              <li>La línea gruesa superior = cejuela (al aire, traste 0)</li>
+              <li>Número dentro del punto = dedo (1=índice…4=meñique)</li>
+            </ul>
+          </div>
+          <div class="eg-card">
+            <h3>Orden de aprendizaje</h3>
+            <p>Empieza por <strong>Em y Am</strong>: requieren solo 2 dedos y son fáciles de afinar. Luego <strong>G, C, D</strong>: con estos cinco acordes puedes tocar la progresión I–IV–V en varias tonalidades. La progresión <strong>Em–Am–G–C</strong> es la base de muchas canciones conocidas.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRACTICO -->
+      <div class="eg-tab-panel hidden" data-panel="practico">
+        <p>Práctica de cambios de acorde. El indicador marca qué acorde toca en cada compás. Al iniciar se activa el <strong>metrónomo del reproductor inferior</strong> (4 pulsos por compás en 4/4); para detener usa el botón ■ del player.</p>
+        <div class="prog-display" id="prog-display">
+          <div class="prog-chord-box current" data-chord="Em">Em</div>
+          <div class="prog-chord-box" data-chord="Am">Am</div>
+          <div class="prog-chord-box" data-chord="G">G</div>
+          <div class="prog-chord-box" data-chord="C">C</div>
+        </div>
+        <div style="display:flex;gap:.75rem;flex-wrap:wrap">
+          <button class="eg-btn" onclick="startChordTrainer()">Iniciar entrenador</button>
+        </div>
+        <p class="hint">Ajusta el BPM en la barra inferior. Empieza a 60 BPM: un acorde por compás (4 tiempos). Cuando el cambio suene limpio, sube gradualmente el tempo.</p>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PASO 5 — TABLATURA
+    ═══════════════════════════════════════════ -->
+    <section class="eg-step-section" id="step-4">
+      <div class="step-hero">
+        <span class="step-badge">Paso 5 de 7</span>
+        <h2>Tablatura</h2>
+        <p class="lead">La tablatura (tab) es el lenguaje escrito universal de la guitarra. Con ella puedes aprender cualquier canción sin necesidad de leer música tradicional. Es tu herramienta principal de aprendizaje de repertorio. Entenderla bien te abre acceso inmediato a millones de canciones.</p>
+      </div>
+
+      <div class="eg-tabs">
+        <button class="eg-tab-btn active" data-tab="aprendo" onclick="switchTab('step-4','aprendo')">Aprendo</button>
+        <button class="eg-tab-btn" data-tab="practico" onclick="switchTab('step-4','practico')">Practico</button>
+      </div>
+
+      <!-- APRENDO -->
+      <div class="eg-tab-panel" data-panel="aprendo">
+        <div class="eg-grid cols2">
+          <div class="eg-card">
+            <h3>Cómo leer tablatura</h3>
+            <ul class="eg-list">
+              <li><strong>6 líneas</strong> = 6 cuerdas (la línea de arriba = cuerda más aguda "e")</li>
+              <li><strong>Números</strong> = traste a pisar en esa cuerda</li>
+              <li><strong>0</strong> = cuerda al aire (sin pisar)</li>
+              <li><strong>x</strong> = no tocar esa cuerda (silenciar)</li>
+              <li>Se lee de <strong>izquierda a derecha</strong> = tiempo</li>
+              <li>Notas apiladas verticalmente = tocar al mismo tiempo</li>
+            </ul>
+          </div>
+          <div class="eg-card">
+            <h3>Afinación estándar</h3>
+            <p>La línea de tablatura corresponde a esta afinación (de arriba a abajo):</p>
+            <div class="tab-block">e | (1.ª cuerda, más aguda)
+B | (2.ª cuerda)
+G | (3.ª cuerda)
+D | (4.ª cuerda)
+A | (5.ª cuerda)
+E | (6.ª cuerda, más grave)</div>
+          </div>
+        </div>
+        <hr class="section-rule">
+        <h3 style="margin:0 0 .5rem">Ejemplo: cuerdas al aire (afinar por oído)</h3>
+        <div class="tab-block tab-linear">e |--0----------|  → E4 (Mi agudo)
+B |--0----------|  → B3 (Si)
+G |--0----------|  → G3 (Sol)
+D |--0----------|  → D3 (Re)
+A |--0----------|  → A2 (La)
+E |--0----------|  → E2 (Mi grave)</div>
+<!--         <hr class="section-rule">
+        <h3 style="margin:0 0 .5rem">Ejemplo: escala de Do mayor (cuerdas D, G, B, e)</h3>
+        <p class="hint" style="margin:0 0 .35rem;font-size:.82rem">Misma proporción entre trastes que en el paso Escalas (mapa posicional, no lectura rítmica).</p>
+        <div class="tab-block tab-pos-map">e |--0--1----3--|
+B |--0--1-------|
+G |--0----2-----|
+D |--0----2--3--|</div> -->
+      </div>
+
+      <!-- PRACTICO -->
+      <div class="eg-tab-panel hidden" data-panel="practico">
+        <p>Lee de izquierda a derecha: una nota por tiempo (corcheas). El demo reproduce la misma secuencia a 60 BPM y respeta el volumen / timbre de guitarra del reproductor.</p>
+        <h3>Ejercicio: escala de Do mayor (1.ª posición)</h3>
+        <div class="tab-block tab-linear">e |----------------------------0--1--3-|
+B |-------------------0--1--3----------|
+G |-------------0--2-------------------|
+D |----0--2--3-------------------------|
+A |-3----------------------------------|
+E |------------------------------------|
+
+Notas (ascendente): Do · Re · Mi · Fa · Sol · La · Si · Do · Re · Mi · Fa · Sol</div>
+        <div style="margin-top:.85rem;display:flex;gap:.65rem;flex-wrap:wrap">
+          <button class="eg-btn ghost" onclick="demoTablaturaCmajor()">Escuchar demo</button>
+        </div>
+        <p class="hint">Empieza en <strong>Do</strong> (traste 3 de la 5.ª cuerda) y sube la escala hasta <strong>Sol</strong> agudo (1.ª cuerda). Toca con el mismo pulso que el demo (60 BPM al pulsar el botón).</p>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PASO 6 — REPERTORIO
+    ═══════════════════════════════════════════ -->
+    <section class="eg-step-section" id="step-5">
+      <div class="step-hero">
+        <span class="step-badge">Paso 6 de 7</span>
+        <h2>«Oye cómo va» — fragmento</h2>
+        <p class="lead">Tema en clave latin rock / cha-cha. Aquí trabajas la progresión que se repite en bucle y el riff principal en las cuerdas agudas. El acompañamiento de práctica usa una base estable (sin los quiebres rítmicos del disco) para que puedas concentrarte en la melodía y en improvisar.</p>
+      </div>
+
+      <div class="eg-tabs">
+        <button class="eg-tab-btn active" data-tab="aprendo" onclick="switchTab('step-5','aprendo')">Aprendo</button>
+        <button class="eg-tab-btn" data-tab="practico" onclick="switchTab('step-5','practico')">Practico</button>
+      </div>
+
+      <!-- APRENDO -->
+      <div class="eg-tab-panel" data-panel="aprendo">
+        <h3 style="margin:0 0 .75rem">Parte 1 — Acordes en secuencia</h3>
+        <p>La armonía de este fragmento se basa en <strong>Am7</strong> seguido de <strong>Re mayor (D)</strong>, una y otra vez. Escucha cada forma y memoriza la digitación antes de unirlas.</p>
+        <div class="chord-row" id="oyc-chord-row"></div>
+        <p class="hint" style="margin-top:.75rem">En la base de práctica (sección Practico) el teclado usa además <strong>D9</strong> (Re con novena) para un color más cercano al estilo latin — aquí en Aprendo trabajamos el <strong>D</strong> mayor en guitarra, como en el paso de acordes abiertos.</p>
+
+        <hr class="section-rule">
+
+        <h3 style="margin:0 0 .75rem">Parte 2 — Melodía principal (tab)</h3>
+        <p>Afinación estándar · 4/4 · ~120 BPM · lee de izquierda a derecha (corcheas). La frase se repite dos veces.</p>
+        <div class="tab-block tab-linear">e |----------7--8--10--7---------------|
+B |--10--10---------------8--10--------|
+G |------------------------------------|
+D |------------------------------------|
+A |------------------------------------|
+E |------------------------------------|
+
+e |----------7--8--10--7---------------|
+B |--10--10---------------8--10--------|
+G |------------------------------------|
+D |------------------------------------|
+A |------------------------------------|
+E |------------------------------------|
+
+Notas (orden temporal): Si Si (2.ª cuerda) · La Si Do La (1.ª) · Sol Si (2.ª); se repite el bloque
+Dedos: en la 2.ª cuerda trastes 10 y 8; en la 1.ª cuerda 7, 8, 10, 7 con dedos cómodos (p. ej. 1-2-4-1 en la subida en e)</div>
+        <div style="margin-top:.85rem;display:flex;gap:.65rem;flex-wrap:wrap">
+          <button class="eg-btn ghost" onclick="demoOyeMelody()">Escuchar melodía (demo)</button>
+        </div>
+      </div>
+
+      <!-- PRACTICO -->
+      <div class="eg-tab-panel hidden" data-panel="practico">
+        <p><strong>Base rítmica y armónica:</strong> al pulsar, el mezclador pone la <strong>percusión latina</strong> al 80 % y el <strong>órgano Hammond</strong> al 70 %. La batería sintética combina cencerro (campana cha-chá), tumbao en congas, güiro (ruido filtrado en banda ancha) y cáscara en timbales; el teclado reparte los acordes en corcheas según el patrón del ejercicio (incluido el anticipo a <strong>D9</strong> al final del primer compás). Bucle estable, sin los quiebres del tema original.</p>
+        <div style="display:flex;gap:.75rem;flex-wrap:wrap;margin:.85rem 0">
+          <button class="eg-btn" id="oye-backing-btn" onclick="toggleOyeComoVaBacking()">▶ Reproducir base (Am7 → D9)</button>
+        </div>
+        <p>Primero toca la <strong>melodía principal</strong> (misma tab que en Aprendo). Cuando la tengas fluida, <strong>improvisa</strong> usando la <strong>pentatónica menor de La</strong> en quinta posición (desde el traste 5).</p>
+        <h3 style="margin:1rem 0 .5rem">Melodía — guía</h3>
+        <div class="tab-block tab-linear">e |----------7--8--10--7---------------|
+B |--10--10---------------8--10--------|
+G |------------------------------------|
+D |------------------------------------|
+A |------------------------------------|
+E |------------------------------------|</div>
+        <h3 style="margin:1.25rem 0 .5rem">La menor pentatónica — 5.ª posición (traste 5)</h3>
+        <div class="tab-block tab-pos-map">e |--5----8--|
+B |--5----8--|
+G |--5--7----|
+D |--5--7----|
+A |--5--7----|
+E |--5----8--|</div>
+        <p class="hint">Detén la base con el mismo botón o con ■ en la barra inferior. Puedes escuchar solo la melodía con «Escuchar melodía (demo)» en la pestaña Aprendo.</p>
+        <div class="eg-card" style="margin-top:1rem">
+          <h3>Postura</h3>
+          <ul class="eg-list">
+            <li>Hombros caídos; muñeca izquierda neutra</li>
+            <li>Al improvisar, no fuerces velocidad: prioriza notas claras con el pulso</li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PASO 7 — TAREAS
+    ═══════════════════════════════════════════ -->
+    <section class="eg-step-section" id="step-6">
+      <div class="step-hero">
+        <span class="step-badge">Paso 7 de 7</span>
+        <h2>Repaso y tareas</h2>
+        <p class="lead">Hemos cubierto postura, primera posición, escalas (diatónica y pentatónica), acordes abiertos, tablatura y primer repertorio. Aquí está el plan de práctica diaria para consolidar lo aprendido antes de la próxima clase.</p>
+      </div>
+
+      <div class="eg-tabs">
+        <button class="eg-tab-btn active" data-tab="aprendo" onclick="switchTab('step-6','aprendo')">Resumen</button>
+        <button class="eg-tab-btn" data-tab="practico" onclick="switchTab('step-6','practico')">Tareas</button>
+      </div>
+
+      <!-- RESUMEN -->
+      <div class="eg-tab-panel" data-panel="aprendo">
+        <div class="eg-grid cols2">
+          <div class="eg-card"><h3>Postura</h3><p>Espalda, hombros, mano izquierda (pulgar, arco, presión) y mano derecha (muñeca, uñeta). Checklist antes de cada sesión.</p></div>
+          <div class="eg-card"><h3>Primera posición</h3><p>Dedos 1–4 cubren trastes 1–4. Un dedo por traste. 6 cuerdas: E–A–D–G–B–e (grave a aguda).</p></div>
+          <div class="eg-card"><h3>Escalas</h3><p>Do mayor: 7 notas (T–T–S–T–T–T–S). La menor pentatónica: 5 notas, misma familia, ideal para improvisar.</p></div>
+          <div class="eg-card"><h3>Acordes abiertos</h3><p>Em, Am, G, C, D. Progresión Em–Am–G–C como base de práctica de cambios.</p></div>
+          <div class="eg-card"><h3>Tablatura</h3><p>6 líneas = 6 cuerdas, números = traste, 0 = al aire, x = silenciar. Se lee izquierda a derecha.</p></div>
+          <div class="eg-card"><h3>Repertorio</h3><p>Fragmento «Oye cómo va»: acordes Am7–D y riff principal; improvisación con pentatónica de La. Opcional: la primera melodía en pentatónica (paso anterior).</p></div>
+        </div>
+      </div>
+
+      <!-- TAREAS -->
+      <div class="eg-tab-panel hidden" data-panel="practico">
+        <div class="task-card">
+          <h3>Tarea 1 — Escala pentatónica con ritmo</h3>
+          <p>Toca la La menor pentatónica ascendente y descendente siguiendo el acompañamiento. Una nota por tiempo (negras).</p>
+          <div class="task-meta">
+            <span>15 min/día</span>
+            <span>Inicio: 60 BPM</span>
+            <span>Meta: subir 5 BPM por sesión</span>
+          </div>
+          <p style="margin-top:.5rem">Criterio de logro: sonar limpio y parejo a 80 BPM, sin mirar el mástil.</p>
+        </div>
+        <div class="task-card">
+          <h3>Tarea 2 — Cambios de acordes</h3>
+          <p>Practica la progresión <strong>Em → Am → G → C</strong>. Empieza con 4 tiempos por acorde, luego 2, luego 1.</p>
+          <div class="task-meta">
+            <span>10 min/día</span>
+            <span>Inicio: 60 BPM</span>
+            <span>Foco: postura de mano izquierda</span>
+          </div>
+          <p style="margin-top:.5rem">Criterio de logro: cambio limpio sin perder el pulso. La velocidad llega sola después de la limpieza.</p>
+        </div>
+        <div class="task-card">
+          <h3>Tarea 3 — Repertorio</h3>
+          <p>Fragmento «Oye cómo va»: memoriza Am7–D y el riff; practica con la base estable y luego improvisa unos compases en pentatónica de La.</p>
+          <div class="task-meta">
+            <span>15 min/día</span>
+            <span>~120 BPM</span>
+            <span>Base + improvisación</span>
+          </div>
+          <p style="margin-top:.5rem">Criterio de logro: melodía fluida y al menos una frase improvisada que respete el pulso.</p>
+        </div>
+        <div class="eg-card" style="border-left:4px solid var(--ok);border-radius:0 12px 12px 0;margin-top:1rem">
+          <h3>Siempre: salud y postura</h3>
+          <ul class="eg-list">
+            <li>Revisa el checklist de postura antes de cada sesión</li>
+            <li>Calentamiento: 2 min de movimientos suaves de muñecas y dedos antes de tocar</li>
+            <li>Pausa activa cada 20–25 minutos: estirar dedos, muñecas, hombros, cuello</li>
+            <li>Si aparece dolor o tensión: para. El dolor nunca es parte del aprendizaje</li>
+          </ul>
+        </div>
+        <div style="margin-top:1.5rem;padding:1rem;background:var(--surface2);border-radius:12px;text-align:center">
+          <p style="color:var(--text);margin-bottom:.5rem">¡Nos vemos en la próxima clase!</p>
+          <a href="/estudioguitarra/" class="eg-btn">← Volver al inicio</a>
+          <p style="margin:1rem 0 .5rem;font-size:.86rem;color:var(--muted)">Cuando hayas cubierto el contenido de esta sesión, puedes registrar el avance para desbloquear la siguiente clase en el listado.</p>
+          <button type="button" class="eg-btn ghost" onclick="egMarkClassComplete(1)">Marcar Clase 1 como completada</button>
+          <p id="eg-complete-hint" hidden style="margin-top:.75rem;font-size:.84rem;color:var(--ok)"></p>
+        </div>
+      </div>
+
+    </section>
+
+  </main><!-- /cls-main -->
+
+  <!-- ── BARRA FLOTANTE (player + navegación) ── -->
+  <div class="float-bar" id="float-bar">
+
+    <!-- Botón expand centrado sobre la línea superior de la barra -->
+    <div class="fp-expand-wrap">
+      <button class="fp-expand-btn" id="fp-expand-btn" onclick="fpToggleExpand()" title="Más opciones">▲ Opciones</button>
+    </div>
+
+    <!-- Panel expandible -->
+    <div class="float-panel" id="float-panel">
+
+      <!-- ── MIXER ── -->
+      <div class="fp-panel-section">
+        <span class="fp-section-title">Mixer</span>
+        <div class="fp-eq">
+
+          <!-- Percusión -->
+          <div class="fp-eq-row" id="fp-row-drum">
+            <button class="fp-mute-btn" id="fp-mute-drum" onclick="fpToggleMute('drum')" title="Silenciar percusión">M</button>
+            <div class="fp-inst-wrap">
+              <button class="fp-inst-name" onclick="fpToggleInstMenu('drum')">Percusión <span class="fp-inst-arrow">▾</span></button>
+              <div class="fp-inst-menu" id="fp-inst-menu-drum">
+                <button onclick="fpSelectInst('drum','acoustic')">🥁 Batería Acústica</button>
+                <button onclick="fpSelectInst('drum','electronic')">⚡ Batería Electrónica</button>
+                <button onclick="fpSelectInst('drum','latin')">🎺 Percusión Latina</button>
+              </div>
+            </div>
+            <input class="fp-eq-slider" type="range" min="0" max="1" step="0.01" value="1" id="fp-drum-vol" oninput="fpSetDrumVol(this.value)">
+            <span class="fp-eq-pct" id="fp-drum-pct">100%</span>
+          </div>
+
+          <!-- Teclado -->
+          <div class="fp-eq-row" id="fp-row-keyboard">
+            <button class="fp-mute-btn" id="fp-mute-keyboard" onclick="fpToggleMute('keyboard')" title="Silenciar teclado">M</button>
+            <div class="fp-inst-wrap">
+              <button class="fp-inst-name" onclick="fpToggleInstMenu('keyboard')">Teclado <span class="fp-inst-arrow">▾</span></button>
+              <div class="fp-inst-menu" id="fp-inst-menu-keyboard">
+                <button onclick="fpSelectInst('keyboard','organ')">🎹 Órgano Hammond</button>
+                <button onclick="fpSelectInst('keyboard','piano')">🎵 Acoustic Piano</button>
+                <button onclick="fpSelectInst('keyboard','strings')">🎻 Strings</button>
+              </div>
+            </div>
+            <input class="fp-eq-slider" type="range" min="0" max="1" step="0.01" value="1" id="fp-keyboard-vol" oninput="fpSetKeyboardVol(this.value)">
+            <span class="fp-eq-pct" id="fp-keyboard-pct">100%</span>
+          </div>
+
+          <!-- Guitarra -->
+          <div class="fp-eq-row" id="fp-row-guitar">
+            <button class="fp-mute-btn" id="fp-mute-guitar" onclick="fpToggleMute('guitar')" title="Silenciar guitarra">M</button>
+            <div class="fp-inst-wrap">
+              <button class="fp-inst-name" onclick="fpToggleInstMenu('guitar')">Guitarra <span class="fp-inst-arrow">▾</span></button>
+              <div class="fp-inst-menu" id="fp-inst-menu-guitar">
+                <button onclick="fpSelectInst('guitar','clean')">🎸 Clean</button>
+                <button onclick="fpSelectInst('guitar','rock')">🔥 Rock (distorsión)</button>
+                <button onclick="fpSelectInst('guitar','jazz')">🎷 Jazz (fuzz)</button>
+              </div>
+            </div>
+            <input class="fp-eq-slider" type="range" min="0" max="1" step="0.01" value="1" id="fp-guitar-vol" oninput="fpSetGuitarVol(this.value)">
+            <span class="fp-eq-pct" id="fp-guitar-pct">100%</span>
+          </div>
+
+          <!-- Master -->
+          <div class="fp-eq-row fp-eq-master">
+            <span style="width:26px;flex-shrink:0"></span><!-- spacer para alinear con mute btn -->
+            <span class="fp-eq-label fp-master-label">▶ Master</span>
+            <input class="fp-eq-slider" type="range" min="0" max="1" step="0.01" value="0.72" id="fp-master-vol" oninput="fpSetMasterVol(this.value)">
+            <span class="fp-eq-pct" id="fp-master-pct">72%</span>
+          </div>
+
+        </div>
+      </div><!-- /mixer -->
+
+      <!-- ── SESIÓN DE ACOMPAÑAMIENTO ── -->
+      <div class="fp-panel-section fp-session-section">
+        <span class="fp-section-title">Sesión de Acompañamiento</span>
+
+        <!-- Compás + Tonalidad -->
+        <div class="sess-top-row">
+          <!-- Compás -->
+          <div class="sess-group">
+            <span class="sess-group-label">Compás</span>
+            <div class="sess-btn-group">
+              <button class="sess-ts-btn active" onclick="fpSessTimeSig(this,'4/4')">4/4</button>
+              <button class="sess-ts-btn" onclick="fpSessTimeSig(this,'3/4')">3/4</button>
+              <button class="sess-ts-btn" onclick="fpSessTimeSig(this,'6/8')">6/8</button>
+            </div>
+          </div>
+          <!-- Tonalidad -->
+          <div class="sess-group sess-key-group">
+            <span class="sess-group-label">Tonalidad</span>
+            <div class="sess-key-row">
+              <select class="sess-select" id="sess-root" onchange="fpSessUpdateChords()">
+                <option>C</option><option>C#</option><option>D</option><option>D#</option>
+                <option>E</option><option>F</option><option>F#</option><option>G</option>
+                <option>G#</option><option>A</option><option>A#</option><option>B</option>
+              </select>
+              <div class="sess-btn-group">
+                <button class="sess-mode-btn active" onclick="fpSessScaleMode(this,'major')">Mayor</button>
+                <button class="sess-mode-btn" onclick="fpSessScaleMode(this,'minor')">Menor</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 slots de acordes -->
+        <div class="sess-chords-row">
+          <div class="sess-chord-slot">
+            <span class="sess-chord-num">1</span>
+            <select class="sess-chord-sel" id="sess-chord-0" onchange="fpSessUpdateChord(0,this)"></select>
+          </div>
+          <div class="sess-chord-slot">
+            <span class="sess-chord-num">2</span>
+            <select class="sess-chord-sel" id="sess-chord-1" onchange="fpSessUpdateChord(1,this)"></select>
+          </div>
+          <div class="sess-chord-slot">
+            <span class="sess-chord-num">3</span>
+            <select class="sess-chord-sel" id="sess-chord-2" onchange="fpSessUpdateChord(2,this)"></select>
+          </div>
+          <div class="sess-chord-slot">
+            <span class="sess-chord-num">4</span>
+            <select class="sess-chord-sel" id="sess-chord-3" onchange="fpSessUpdateChord(3,this)"></select>
+          </div>
+        </div>
+
+        <button class="sess-start-btn" id="sess-start-btn" onclick="fpSessToggle()">▶ Comenzar sesión</button>
+
+      </div><!-- /sesión -->
+
+    </div>
+
+    <!-- Controles siempre visibles -->
+    <div class="float-controls">
+      <!-- Botón play/stop dinámico: cambia de ▶ a ⏹ cuando hay audio activo -->
+      <button class="fp-play-btn inactive" id="fp-play" onclick="fpTogglePlayStop()" title="Play / Stop">&#9654;</button>
+      <span class="fp-pulse off" id="fp-pulse"></span>
+      <!-- Icono metrónomo -->
+      <button class="fp-metro-icon-btn" id="fp-metro-icon-btn" onclick="fpToggleMetro()" title="Metrónomo (activa/desactiva)">
+        <svg width="13" height="16" viewBox="0 0 13 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1.5 15L6.5 1.5L11.5 15H1.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+          <line x1="6.5" y1="11" x2="9.8" y2="6.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          <circle cx="10.2" cy="5.9" r="1.1" fill="currentColor"/>
+        </svg>
+      </button>
+      <div class="fp-bpm-mini">
+        <button class="fp-bpm-adj" onclick="fpBpm(-5)">−</button>
+        <input class="fp-bpm-num" type="number" id="fp-bpm-val" value="88" min="1" max="300"
+               title="Clic para editar el BPM"
+               onchange="fpBpmInput(this.value)"
+               onfocus="this.select()">
+        <button class="fp-bpm-adj" onclick="fpBpm(+5)">+</button>
+        <span class="fp-bpm-label">BPM</span>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="../../js/audio-engine.js"></script>
+  <script src="js/clase1.js"></script>
+</body>
+</html>

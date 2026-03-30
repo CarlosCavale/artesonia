@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EstudioGuitarra — Plataforma de aprendizaje</title>
+  <meta name="description" content="Plataforma de estudio de guitarra eléctrica. Clases interactivas con audio, diagramas y ejercicios guiados.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estudioguitarra.css">
+  <style>
+    .land-main { min-height: calc(100vh - 60px); }
+    .land-footer { padding: 1.5rem 2rem; text-align: center; font-size: .82rem; color: var(--muted); border-top: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <header class="land-header">
+    <a class="land-logo" href="/estudioguitarra/">Estudio<span>Guitarra</span></a>
+    <a href="/" class="eg-btn ghost" style="font-size:.8rem;padding:.4rem .8rem">← ArtesOnía</a>
+  </header>
+
+  <main class="land-main">
+    <div class="land-hero">
+      <span class="land-badge">Plataforma de estudio personalizado</span>
+      <h1>Guitarra eléctrica,<br>paso a paso</h1>
+      <p>Contenidos informativos y prácticos, audio sintetizado en el navegador y ejercicios interactivos diseñados para aprender de forma progresiva, sana y musical.</p>
+    </div>
+
+    <div class="land-grid">
+      <!-- ── CLASE 1 ── -->
+      <article class="class-card active" data-class-id="1" data-has-page="true" data-href="/estudioguitarra/clase/1/">
+        <div class="class-card-top"></div>
+        <div class="class-card-body">
+          <p class="class-num">Clase 1</p>
+          <h2 class="class-title">Fundamentos</h2>
+          <p class="class-desc">Postura y salud, primera posición en el mástil, escalas (diatónica y pentatónica), acordes abiertos, tablatura y primer repertorio.</p>
+          <div class="class-meta">
+            <span>45–60 min</span>
+            <span>Nivel inicial</span>
+          </div>
+          <p class="class-lock-msg" hidden>Disponible al completar la clase anterior.</p>
+          <div class="class-card-action"><a href="/estudioguitarra/clase/1/" class="eg-btn" style="align-self:flex-start">Iniciar clase</a></div>
+        </div>
+      </article>
+
+      <!-- ── CLASE 2 ── -->
+      <article class="class-card locked" data-class-id="2" data-has-page="false" data-href="">
+        <div class="class-card-top"></div>
+        <div class="class-card-body">
+          <p class="class-num">Clase 2</p>
+          <h2 class="class-title">Groove, Color y Power Chords</h2>
+          <p class="class-desc">Consolidación de postura corporal y posiciones, acordes con 7.ª (menores y dominantes), introducción a la escala dórica, power chords (acordes de quinta) y repertorio sincopado.</p>
+          <div class="class-meta">
+            <span>45–60 min</span>
+            <span>Nivel básico</span>
+          </div>
+          <p class="class-lock-msg">Disponible al completar la Clase 1.</p>
+          <div class="class-card-action"></div>
+        </div>
+      </article>
+
+      <!-- ── CLASE 3 ── -->
+      <article class="class-card locked" data-class-id="3" data-has-page="false" data-href="">
+        <div class="class-card-top"></div>
+        <div class="class-card-body">
+          <p class="class-num">Clase 3</p>
+          <h2 class="class-title">Modos y Cejillas</h2>
+          <p class="class-desc">Estudio de las escalas dórica y mixolidia, introducción técnica a los acordes con cejillo (bar chords) cuidando la ergonomía de la mano izquierda, y aplicación en repertorio rock.</p>
+          <div class="class-meta">
+            <span>45–60 min</span>
+            <span>Nivel básico</span>
+          </div>
+          <p class="class-lock-msg">Disponible al completar la Clase 2.</p>
+          <div class="class-card-action"></div>
+        </div>
+      </article>
+
+      <!-- ── CLASE 4 ── -->
+      <article class="class-card locked" data-class-id="4" data-has-page="false" data-href="">
+        <div class="class-card-top"></div>
+        <div class="class-card-body">
+          <p class="class-num">Clase 4</p>
+          <h2 class="class-title">Desplazamiento y Extensión</h2>
+          <p class="class-desc">Desplazamiento horizontal por el mástil, conectando posiciones para extender el ámbito sonoro y visual de las escalas aprendidas (pentatónica, diatónica y modos) por todo el diapasón.</p>
+          <div class="class-meta">
+            <span>45–60 min</span>
+            <span>Nivel pre-intermedio</span>
+          </div>
+          <p class="class-lock-msg">Disponible al completar la Clase 3.</p>
+          <div class="class-card-action"></div>
+        </div>
+      </article>
+
+      <!-- ── CLASE 5 ── -->
+      <article class="class-card locked" data-class-id="5" data-has-page="false" data-href="">
+        <div class="class-card-top"></div>
+        <div class="class-card-body">
+          <p class="class-num">Clase 5</p>
+          <h2 class="class-title">Conexión Escala-Acorde e Improvisación</h2>
+          <p class="class-desc">Comprensión visual de la relación entre las escalas y la estructura de los acordes a lo largo del mástil, y aplicación práctica mediante improvisación extendida sobre pistas de acompañamiento (backing tracks).</p>
+          <div class="class-meta">
+            <span>45–60 min</span>
+            <span>Nivel pre-intermedio</span>
+          </div>
+          <p class="class-lock-msg">Disponible al completar la Clase 4.</p>
+          <div class="class-card-action"></div>
+        </div>
+      </article>
+
+      <!-- ── CLASE 6 ── -->
+      <article class="class-card locked" data-class-id="6" data-has-page="false" data-href="">
+        <div class="class-card-top"></div>
+        <div class="class-card-body">
+          <p class="class-num">Clase 6</p>
+          <h2 class="class-title">Expresión y Articulación</h2>
+          <p class="class-desc">Desarrollo de técnicas expresivas de mano izquierda para dar intención a las notas: hammer-ons, pull-offs, slides (deslizamientos) y vibrato básico. Aplicación en fraseo y solos de rock.</p>
+          <div class="class-meta">
+            <span>45–60 min</span>
+            <span>Nivel intermedio</span>
+          </div>
+          <p class="class-lock-msg">Disponible al completar la Clase 5.</p>
+          <div class="class-card-action"></div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="land-footer">
+    EstudioGuitarra · Plataforma de aprendizaje · <a href="/">ArtesOnía</a>
+  </footer>
+  <script src="js/landing.js" defer></script>
+</body>
+</html>

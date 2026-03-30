@@ -1,0 +1,21 @@
+Imágenes opcionales (reemplazan al fallback de stock si existen en esta carpeta).
+Ruta base en el servidor: /estudioguitarra/images/
+
+Archivos esperados (mismo nombre exacto, JPG recomendado):
+
+  postura-cuerpo.jpg
+  postura-mano-izquierda.jpg
+  postura-mano-derecha.jpg
+  postura-uneta.jpg
+  primera-posicion-mastil.jpg
+  escala-diatonica-diagrama.jpg
+  escala-pentatonica-diagrama.jpg
+  acordes-abiertos.jpg
+  tablatura-partitura.jpg
+  repertorio-practica.jpg
+
+Rutas completas de ejemplo:
+  public/estudioguitarra/images/postura-cuerpo.jpg
+  → URL https://artesonia.cl/estudioguitarra/images/postura-cuerpo.jpg
+
+Si un archivo no está presente, la página usa la imagen de respaldo (Unsplash) definida en index.html.
